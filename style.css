@@ -1,0 +1,223 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:linear-gradient(135deg,#667eea,#764ba2);
+
+  padding:20px;
+}
+
+.container{
+  width:100%;
+  max-width:500px;
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+  text-align:center;
+
+  margin-bottom:25px;
+
+  color:#333;
+}
+
+.input-box{
+  display:flex;
+
+  gap:10px;
+
+  margin-bottom:20px;
+}
+
+.input-box input{
+  flex:1;
+
+  padding:12px;
+
+  border:2px solid #ddd;
+
+  border-radius:10px;
+
+  font-size:16px;
+
+  outline:none;
+
+  transition:0.3s;
+}
+
+.input-box input:focus{
+  border-color:#667eea;
+}
+
+.input-box button{
+  padding:12px 18px;
+
+  border:none;
+
+  background:#667eea;
+
+  color:white;
+
+  border-radius:10px;
+
+  cursor:pointer;
+
+  font-size:16px;
+
+  transition:0.3s;
+}
+
+.input-box button:hover{
+  background:#5568d8;
+}
+
+ul{
+  list-style:none;
+}
+
+li{
+  background:#f4f4f4;
+
+  padding:15px;
+
+  border-radius:12px;
+
+  margin-bottom:12px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  transition:0.3s;
+}
+
+li.completed span{
+  text-decoration:line-through;
+
+  color:gray;
+}
+
+.actions{
+  display:flex;
+
+  gap:8px;
+}
+
+.complete-btn,
+.delete-btn{
+  border:none;
+
+  padding:8px 12px;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+  color:white;
+
+  transition:0.3s;
+}
+
+.complete-btn{
+  background:#28a745;
+}
+
+.complete-btn:hover{
+  background:#218838;
+}
+
+.delete-btn{
+  background:#dc3545;
+}
+
+.delete-btn:hover{
+  background:#c82333;
+}
+
+.empty{
+  text-align:center;
+
+  color:#777;
+
+  margin-top:15px;
+}
+
+.edit-btn{
+  background:#ffc107;
+
+  border:none;
+
+  padding:8px 12px;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+  color:white;
+
+  transition:0.3s;
+}
+
+.edit-btn:hover{
+  background:#e0a800;
+}
+.edit-input{
+  flex:1;
+
+  padding:8px;
+
+  border:2px solid #667eea;
+
+  border-radius:8px;
+
+  outline:none;
+
+  font-size:16px;
+}
+
+.error{
+  border-color:red !important;
+
+  animation:shake 0.3s;
+}
+
+@keyframes shake{
+
+  0%{
+    transform:translateX(0);
+  }
+
+  25%{
+    transform:translateX(-5px);
+  }
+
+  50%{
+    transform:translateX(5px);
+  }
+
+  75%{
+    transform:translateX(-5px);
+  }
+
+  100%{
+    transform:translateX(0);
+  }
+
+}
